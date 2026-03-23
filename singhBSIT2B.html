@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>PIZZA by the SLICEABILITY</title>
+</head>
+<body style="background-color:orange">
+	<!--This is the heading of the page-->
+	<h1>PIZZA by the SLICEABILITY</h1><br>
+	<p>Customizza your Pizza!</p><br>
+	
+	<form action="#placeorder" method="POST">
+	<!--div of the Personal Details of our beloved customers-->
+	<div class="perDet">
+		<h3>1. Personal Details</h3>
+		<label for="fullname">Full Name:</label><br>
+		<input type="text" minlength="1" maxlength="30"><br>
+		
+		<label for="emailadd">Email:</label><br>
+		<input type="email" required><br>
+		
+		<label for="phonenumber">Phone Number:</label><br>
+		<input type="number" minlength="1" maxlength="11" required><br>
+		
+		<label for="personage">Age:</label><br>
+		<input type="number" min="1" max="99"><br>
+	</div>
+	
+	<!--div of the pizza size you prefer-->
+	<div class="pizzaSize">
+		<label for="size"><h3>2. Select a Pizza Size</h3></label>
+		<input type="radio" name="size">Small<br>
+		<input type="radio" name="size" checked>Medium<br>
+		<input type="radio" name="size">Large<br>
+		<input type="radio" name="size">Extra Large<br>
+	</div>
+	
+	<!--div of the crust type, if you want your pizza's level of piizzzzaaaaaaaaaaness-->
+	<div class="crustType">
+		<h3>3. Select a Crust Type</h3>
+		<select name="crust">
+			<option value="crustchoose" disabled>-- Choose a Crust --</option>
+			<option value="thin">Thin Crust</option>
+			<option value="thick">Thick Crust</option>
+			<option value="cheesestuffed">Cheese Stuffed</option>
+			<option value="glutenfree">Gluten-Free</option>
+		</select>
+	</div>
+	
+	<!--div about the sauce options, the best part of the pizza-->
+	<div class="sauceType">
+		<h3>4. Choose your Sauce</h3>
+		<select name="sauce">
+			<optgroup value="classic">
+				Classic<br>
+				<option value="tomato">Tomato</option>
+				<option value="whitegarlic">White Garlic</option>
+			</optgroup>
+			<optgroup value="special">
+				Special<br>
+				<option value="pesto">Pesto</option>
+				<option value="barbecue">Barbecue</option>
+			</optgroup>
+		</select>
+	</div>
+	
+	<!--div of the toppings you want because pizza would be much enjoyable with toppings-->
+	<div class="topPings">
+		<label for="toppings"><h3>5. Choose Your Toppings</h3></label>
+		<input type="checkbox" id="cheese" name="toppings" checked>Cheese<br>
+		<input type="checkbox" id="pepperoni" name="toppings">Pepperoni<br>
+		<input type="checkbox" id="mushrooms" name="toppings">Mushrooms<br>
+		<input type="checkbox" id="onions" name="toppings">Onions<br>
+		<input type="checkbox" id="bellpeppers" name="toppings">Bell Peppers<br>
+		<input type="checkbox" id="olives" name="toppings">Olives<br>
+		<input type="checkbox" id="bacon" name="toppings">Bacon<br>
+		<input type="checkbox" id="pineapple" name="toppings" title="Warning! Pineapple on Pizza is controverisal.">
+		Pineapple<br>
+	</div>
+	
+	<!--div of the delivery method, making sure your pizza will come to your house fresh as new-->
+	<div class="deliveryMethod">
+		<label for="deliver"><h3>6. Select Delivery Method</h3></label>
+		<input type="radio" name="deliver">Pickup<br>
+		<input type="radio" name="deliver">Home Delivery<br>
+		
+		<label for="address">Delivery Address:</label><br>
+		<input type="text" rows="4" col="3" placeholder="Enter your full delivery address..."><br>
+	</div>
+	
+	<!--div of the special requests, our pizza service will never compromise and cause harm for our best customers-->
+	<div class="specialRequest">
+		<label for="request"><h3>7. Special Request</h3></label><br>
+		<input type="text" rows="4" col="3" placeholder="Any allergies or delivery instructions?"><br>
+	</div>
+	
+	<!--div of the payment, a delicious pizza always caused by stable payment-->
+	<div class="paymentMethod">
+		<h3>8. Payment</h3>
+		<fieldset>
+			<legend>Payment Details:</legend>
+			<label for="methodpay">Payment Method:</label><br>
+			<select name="pay">
+				<option value="creditcard" selected>Credit Card</option>
+				<option value="gcash">GCash</option>
+				<option value="cod">Cash On Delivery</option>
+				
+			<label for="cardno">Card Number: (Required for Credit Card only)<label><br>
+			<input type="number" placeholder="1234567890123456" pattern="[0-9]{16}"><br>
+		</fieldset>
+	</div>
+	
+	<!--div of the price, the best part of this page because the best discounts are approaching just to meet your
+	desires and satisfactions-->
+	<div class="priceList">
+		
+	</div>
+	
+	<!--the div where the battle of filling out the form ends and lets our customer enjoyly waiting for their pizza-->
+	<div class="endOfFilling">
+	<input type="button">Place My Order
+	<input type="button">Start Over<br>
+	</div>
+	
+	</form>
+</body>
+</html>
